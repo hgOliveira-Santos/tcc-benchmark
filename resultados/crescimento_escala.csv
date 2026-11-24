@@ -1,0 +1,13 @@
+cenario,implementacao,n_min,n_max,fator_g,custo_marginal_us_por_registro,custo_marginal_vs_especialista
+A,Especialista,2000,20000,13.121,0.1548,1.0
+A,Sonnet_5.5_low,2000,20000,13.397,0.1606,1.037
+A,Gemini_Flash_3.8_low,2000,20000,13.109,0.1652,1.067
+B,Especialista,50000,500000,10.246,0.7073,1.0
+B,Sonnet_5.5_low,50000,500000,9.816,1.517,2.145
+B,Gemini_Flash_3.8_low,50000,500000,10.372,1.4766,2.088
+C,Especialista,2000,20000,12.345,0.3893,1.0
+C,Sonnet_5.5_low,2000,20000,12.561,0.4171,1.071
+C,Gemini_Flash_3.8_low,2000,20000,13.101,0.4412,1.133
+D,Especialista,2000,20000,2.838,1.1335,1.0
+D,Sonnet_5.5_low,2000,20000,5.859,3.7957,3.349
+D,Gemini_Flash_3.8_low,2000,20000,5.757,3.9023,3.443

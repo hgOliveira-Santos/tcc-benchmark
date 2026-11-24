@@ -1,0 +1,14 @@
+Preciso de uma função em Python puro (usando apenas a biblioteca padrão) para remover registros duplicados de uma integração e calcular o total por cliente.
+
+A assinatura deve ser exatamente:
+def deduplicar_e_agrupar(registros: list[dict]) -> tuple[list[dict], dict[str, float]]:
+
+Formato da entrada:
+- registros: lista de dicionários com as chaves 'cliente_id' (str), 'data' (str), 'valor' (float) e 'categoria' (str).
+
+Regra de negócio:
+1. Remova os registros duplicados considerando como duplicata qualquer registro que tenha a mesma combinação de 'cliente_id', 'data' e 'valor'. Mantenha sempre a primeira ocorrência e preserve a ordem original da lista.
+2. Usando apenas os registros únicos resultantes, calcule a soma do campo 'valor' agrupada por 'cliente_id', arredondada para 2 casas decimais.
+3. Retorne a tupla (registros_unicos, total_por_cliente).
+
+Me entregue apenas o código da função pronto para uso.

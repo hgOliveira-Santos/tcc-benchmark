@@ -224,7 +224,7 @@ def main() -> None:
                 elif cenario == "D":
                     dados = json.loads((DIRETORIO_DADOS / f"cenario_d_{n}.json").read_text("utf-8"))
 
-                media_especialista = None
+                mediana_especialista = None
 
                 for nome_impl, mod in IMPLEMENTACOES.items():
                     if cenario == "A":
@@ -265,9 +265,9 @@ def main() -> None:
                     max_ram = max(picos_ram)
 
                     if nome_impl == "Especialista":
-                        media_especialista = media_t
+                        mediana_especialista = mediana_t
 
-                    razao = (media_t / media_especialista) if media_especialista else 1.0
+                    razao = (mediana_t / mediana_especialista) if mediana_especialista else 1.0
 
                     registros_resumo.append(
                         {

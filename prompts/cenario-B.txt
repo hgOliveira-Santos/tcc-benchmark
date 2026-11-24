@@ -1,0 +1,12 @@
+Preciso de uma função em Python puro (usando apenas a biblioteca padrão, sem pandas) para ler um arquivo CSV de despesas e somar os valores por departamento.
+
+A assinatura deve ser exatamente:
+def agregar_despesas_csv(caminho_arquivo: str) -> dict[str, float]:
+
+Formato do arquivo CSV:
+Possui cabeçalho com as colunas: id,data,departamento,status,valor
+
+Regra de negócio:
+Leia o arquivo, considere apenas as linhas em que a coluna 'status' seja igual a 'APROVADO', e retorne um dicionário mapeando cada 'departamento' para a soma dos seus respectivos valores (float), arredondada para 2 casas decimais.
+
+Me entregue apenas o código da função pronto para uso.

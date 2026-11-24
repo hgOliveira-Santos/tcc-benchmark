@@ -1,0 +1,21 @@
+Preciso de uma função em Python puro (usando apenas a biblioteca padrão sqlite3) para processar um lote de lançamentos financeiros em um banco SQLite já existente.
+
+A assinatura deve ser exatamente:
+def processar_lancamentos(caminho_db: str, lancamentos: list[dict]) -> int:
+
+Estrutura do banco SQLite já existente:
+- Tabela 'clientes': colunas id (TEXT PRIMARY KEY), nome (TEXT), saldo (REAL).
+- Tabela 'extrato': colunas id (INTEGER PRIMARY KEY AUTOINCREMENT), cliente_id (TEXT), nome_cliente (TEXT), valor (REAL).
+
+Formato da entrada:
+- caminho_db: caminho para o arquivo .db do SQLite.
+- lancamentos: lista de dicionários com as chaves 'cliente_id' (str) e 'valor' (float).
+
+Regra de negócio:
+Para cada lançamento da lista (preservando a ordem):
+1. Verifique se o 'cliente_id' existe na tabela 'clientes'. Se não existir, ignore o lançamento.
+2. Atualize o 'saldo' do cliente na tabela 'clientes' somando o 'valor' do lançamento.
+3. Insira um registro correspondente na tabela 'extrato' contendo cliente_id, o nome atual do cliente (nome_cliente) e o valor.
+4. Ao final, retorne a quantidade inteira de lançamentos processados com sucesso.
+
+Me entregue apenas o código da função pronto para uso.

@@ -1,0 +1,14 @@
+Preciso de uma função em Python puro (usando apenas a biblioteca padrão) para conciliar pedidos e pagamentos de uma empresa.
+
+A assinatura deve ser exatamente:
+def conciliar_pedidos(pedidos: list[dict], pagamentos: list[dict]) -> tuple[list[dict], list[dict]]:
+
+Formato das entradas:
+- pedidos: lista de dicionários com as chaves 'pedido_id' (str), 'cliente_id' (str) e 'valor' (float).
+- pagamentos: lista de dicionários com as chaves 'pagamento_id' (str), 'pedido_id' (str), 'valor_pago' (float) e 'status' (str).
+
+Regra de negócio:
+Um pedido é considerado pago se existir pelo menos um registro em 'pagamentos' com o mesmo 'pedido_id' e com status igual a 'CONFIRMADO'.
+A função deve retornar uma tupla (pedidos_pagos, pedidos_pendentes), contendo duas listas com os dicionários dos pedidos correspondentes.
+
+Me entregue apenas o código da função pronto para uso.
