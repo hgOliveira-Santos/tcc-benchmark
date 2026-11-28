@@ -15,7 +15,8 @@ O experimento compara o tempo de execução e o pico de memória de códigos ger
 | `gerar_dados.py` | Gera as bases sintéticas em `dados/` (`SEED = 42`) |
 | `run_benchmark.py` | Valida a equivalência funcional e mede tempo e memória |
 | `analise_estatistica.py` | Shapiro-Wilk, Mann-Whitney U, Holm-Bonferroni, r_rb, R e G |
-| `resultados/` | Medições brutas e tabelas da análise |
+| `gerar_figuras.py` | Figuras (300 DPI, paleta Okabe-Ito) em `resultados/figuras/` e tabelas formatadas em `resultados/tabelas/` |
+| `resultados/` | Medições brutas, tabelas da análise, figuras e tabelas formatadas |
 
 ## Como reproduzir
 
@@ -26,6 +27,7 @@ python gerar_dados.py
 python run_benchmark.py
 pip install -r requirements.txt
 python analise_estatistica.py
+python gerar_figuras.py
 ```
 
 A pasta `dados/` não é versionada: `gerar_dados.py` recria os mesmos arquivos a partir da semente fixa.
