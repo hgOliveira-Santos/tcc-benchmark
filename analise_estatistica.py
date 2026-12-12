@@ -181,7 +181,7 @@ def main() -> None:
 
     nao_normais = sum(not r["normal_a_5pct"] for r in descritiva)
     significativas = sum(r["significativo"] for r in comparacoes)
-    print(f"Shapiro-Wilk: {nao_normais} de {len(descritiva)} grupos rejeitam normalidade (α = {ALFA}).")
+    print(f"Shapiro-Wilk: {nao_normais} de {len(descritiva)} grupos rejeitam normalidade (alfa = {ALFA}).")
     print(f"Mann-Whitney + Holm: {significativas} de {len(comparacoes)} comparações significativas.")
     print(f"Outliers de Tukey: {sum(r['outliers_tukey'] for r in descritiva)} no total.")
     print(f"\nResultados exportados em '{DIRETORIO_RESULTADOS}/'.")
